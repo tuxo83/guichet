@@ -17,7 +17,7 @@ import { answer, HISTORY } from '../src/core.mjs';
 import { provider, embedder } from '../src/providers.mjs';
 import { openIndex } from '../src/store.mjs';
 
-export const VERSION = '0.2.0';
+export const VERSION = '0.2.2-next.1';
 const env = process.env;
 const arg = (name) => { const i = process.argv.indexOf(name); return i >= 0 ? process.argv[i + 1] : undefined; };
 const DOCS = arg('--docs') || env.GUICHET_DOCS || '/work/guichet';

@@ -22,7 +22,7 @@
  * array per event), now. A guichet's settings: see DEFAULTS. */
 final class GuichetRelay
 {
-    public const VERSION = '0.2.1';
+    public const VERSION = '0.2.2-next.1';
     private const OPEN_SECONDS = 60;
     private const SEEN_SECONDS = 10;
     private const ID = '/^[a-z0-9][a-z0-9-]{0,62}$/';

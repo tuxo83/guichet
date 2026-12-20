@@ -1,6 +1,6 @@
 {
   "name": "guichet-relay",
-  "version": "0.1.1",
+  "version": "0.2.2-next.1",
   "description": "Relay between a website's visitors and a Guichet engine: one thread per signed-in person, plain HTTP + JSON, no dependency.",
   "type": "module",
   "main": "index.mjs",

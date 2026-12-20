@@ -1,6 +1,6 @@
 {
   "name": "guichet-relay-php",
-  "version": "0.2.1",
+  "version": "0.2.2-next.1",
   "private": true,
   "description": "Tests of the PHP Guichet relay (the relay itself is src/GuichetRelay.php, no dependency).",
   "type": "module",

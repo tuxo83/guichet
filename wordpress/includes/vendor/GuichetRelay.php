@@ -1,5 +1,5 @@
 <?php
-/* Copied from ../relay-php (0.2.1, src/GuichetRelay.php), unchanged below the
+/* Copied from ../relay-php (0.2.2-next.1, src/GuichetRelay.php), unchanged below the
  * guard: the same relay as any PHP site. Update by copying the file again. */
 defined( 'ABSPATH' ) || exit;
 if ( class_exists( 'GuichetRelay', false ) ) return; // another plugin brought its copy first
@@ -26,7 +26,7 @@ if ( class_exists( 'GuichetRelay', false ) ) return; // another plugin brought i
  * array per event), now. A guichet's settings: see DEFAULTS. */
 final class GuichetRelay
 {
-    public const VERSION = '0.2.1';
+    public const VERSION = '0.2.2-next.1';
     private const OPEN_SECONDS = 60;
     private const SEEN_SECONDS = 10;
     private const ID = '/^[a-z0-9][a-z0-9-]{0,62}$/';

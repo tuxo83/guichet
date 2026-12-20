@@ -1,6 +1,6 @@
 {
   "name": "guichet",
-  "version": "0.2.0",
+  "version": "0.2.2-next.1",
   "description": "An AI that answers questions from its documents and can do nothing else: no tool, secrets masked, any model provider.",
   "type": "module",
   "bin": {

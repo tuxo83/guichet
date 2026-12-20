@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Guichet
  * Description:       An assistant that answers your visitors from your documents, and can do nothing else. Several guichets, each with its audience, limits and engine tokens; the engine connects out to your site.
- * Version:           0.1.2
+ * Version:           0.2.2-next.1
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            tuxo83
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'GUICHET_VERSION', '0.1.2' );
+define( 'GUICHET_VERSION', '0.2.2-next.1' );
 define( 'GUICHET_FILE', __FILE__ );
 define( 'GUICHET_DIR', plugin_dir_path( __FILE__ ) );
 define( 'GUICHET_URL', plugin_dir_url( __FILE__ ) );
