@@ -1,7 +1,7 @@
 <?php
 /**
- * Settings › Guichet: the list of guichets, a guichet's page (Général, Accès, Limites, Jetons,
- * Intégration, with its state beside), its journal. Administrators only (manage_options); every
+ * Settings › Guichet: the list of guichets, a guichet's page (General, Acces, Limites, Jetons,
+ * Integration, with its state beside), its journal. Administrators only (manage_options); every
  * change goes through admin-post.php with a nonce.
  *
  * @package Guichet
@@ -237,7 +237,7 @@ final class Guichet_Admin {
 		printf( '<input type="hidden" name="old_id" value="%s">', esc_attr( $id ) );
 		echo '<div class="guichet-columns"><div class="guichet-main">';
 
-		/* Général */
+		/* General */
 		self::box( 'general', __( 'General', 'guichet' ) );
 		echo '<table class="form-table" role="presentation">';
 		self::field( esc_html__( 'Name', 'guichet' ), sprintf( '<input class="regular-text" name="g[name]" value="%s" required>', esc_attr( $g['name'] ) ), __( 'Shown at the top of the chat.', 'guichet' ) );
@@ -260,7 +260,7 @@ final class Guichet_Admin {
 		self::field( esc_html__( 'Tone', 'guichet' ), sprintf( '<input class="large-text" name="g[tone]" maxlength="300" value="%s" placeholder="%s">', esc_attr( $g['tone'] ), esc_attr__( 'e.g. sober and warm', 'guichet' ) ), __( 'Style of the answers, in free text. Empty: neutral and sober.', 'guichet' ) );
 		echo '</table></div></div>';
 
-		/* Accès */
+		/* Acces */
 		self::box( 'acces', __( 'Access', 'guichet' ), __( 'who may ask a question', 'guichet' ) );
 		$radio = static fn ( $v, $label, $more ) => sprintf( '<label class="guichet-radio"><input type="radio" name="g[access]" value="%s"%s> <strong>%s</strong>%s</label>', esc_attr( $v ), checked( $g['access'], $v, false ), esc_html( $label ), '' !== $more ? ' — ' . esc_html( $more ) : '' );
 		echo $radio( 'admins', __( 'Administrators only', 'guichet' ), __( 'by default', 'guichet' ) ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in $radio

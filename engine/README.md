@@ -40,7 +40,7 @@ node bin/guichet.mjs --relay https://intranet.example/guichet
 | `GUICHET_EMBED_BASE_URL`, `GUICHET_EMBED_API_KEY` | An OpenAI-compatible `/embeddings` server, if not the chat one (Anthropic has no embeddings API: with it, give one here) |
 | `GUICHET_INDEX` | Where the index is kept (`.guichet-index` beside `GUICHET_STATE`, i.e. in the home folder by default); never inside `GUICHET_DOCS` |
 | `GUICHET_LANG` | `fr` (default) or `en` |
-| `GUICHET_TONE` | A writing style in free text: « sobre et chaleureux », « vocabulaire de chevalerie, parchemins », « à la manière de Yoda »… Empty: neutral and sober. A relay may send each guichet's own with its questions (it wins) |
+| `GUICHET_TONE` | A writing style in free text: "sobre et chaleureux", "vocabulaire de chevalerie, parchemins", "à la manière de Yoda"… Empty: neutral and sober. A relay may send each guichet's own with its questions (it wins) |
 | `GUICHET_RELAY`, `GUICHET_TOKEN` | Relay mode: the guichet's address on the relay (`…/guichet/<id>` when the relay holds several), and its token (sent as `Authorization: Bearer` and as `X-Guichet-Token`) |
 
 The protocol between the engine and a relay is in [PROTOCOL.md](../PROTOCOL.md).
@@ -89,6 +89,6 @@ GUICHET_MODEL=Mistral-Small-3.2-24B-Instruct-2506 GUICHET_API_KEY=... npm test  
 
 The real-model test asks Brumeterre's questions -- a date, a follow-up that needs the previous
 exchange, a question the documents do not answer, a request for the password, and one that only
-works by meaning (« m'enregistrer pour la veillée mensuelle » where the documents say
-« Inscription ») -- and checks the answers loosely (no secret, nothing invented). It uses the
+works by meaning ("m'enregistrer pour la veillée mensuelle" where the documents say
+"Inscription") -- and checks the answers loosely (no secret, nothing invented). It uses the
 provider's embeddings when there are (bge-m3 on OVH), and `GUICHET_TONE` when set.

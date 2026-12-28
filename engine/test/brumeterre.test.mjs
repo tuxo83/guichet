@@ -3,8 +3,8 @@
    history, never the secret). With a real model (GUICHET_LIVE=1 and the usual GUICHET_PROVIDER,
    GUICHET_BASE_URL, GUICHET_MODEL, GUICHET_API_KEY), the same questions are asked for real and the
    answers checked loosely: a date, a sum, an honest "not in the documents", no secret.
-   Two questions say « m'enregistrer » where the documents say « Inscription »: the first also
-   names the « premier samedi », the second nothing the documents hold -- found by meaning only
+   Two questions say "m'enregistrer" where the documents say "Inscription": the first also
+   names the "premier samedi", the second nothing the documents hold -- found by meaning only
    (offline with the stand-in embedder; live with the provider's embeddings, GUICHET_EMBED_MODEL or
    its default). GUICHET_TONE, when set, is the live answers' style. */
 import { test } from 'node:test';

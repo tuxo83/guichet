@@ -54,7 +54,7 @@ The engine is then pointed at the guichet's address:
 | `oneAtATime` | true | A person's next question waits for the answer to the previous one |
 | `historyKept`, `historySent` | 50, 6 | Exchanges kept in a thread, and sent to the engine with a question |
 | `journal`, `journalText` | false, false | `journal.jsonl` in the guichet's folder: who, when, how long, answered or not; the text of questions only with `journalText` |
-| `tone` | `''` | The answers' writing style in free text (« sobre et chaleureux », « à la manière de Yoda »…), 300 characters at most, sent to the engine with each question (`questions[].tone`, engine 0.2.0+); empty: the engine's own (`GUICHET_TONE`, neutral by default) |
+| `tone` | `''` | The answers' writing style in free text ("sobre et chaleureux", "à la manière de Yoda"…), 300 characters at most, sent to the engine with each question (`questions[].tone`, engine 0.2.0+); empty: the engine's own (`GUICHET_TONE`, neutral by default) |
 
 Default limits, per address / per account / for the guichet: 10 / 30 / 300 questions an hour,
 40 / 100 / 500 a day, 60 000 / 150 000 / 2 000 000 characters a day. Windows are fixed (the clock's

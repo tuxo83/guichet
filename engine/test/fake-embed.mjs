@@ -1,6 +1,6 @@
 /* A stand-in embedding model for the offline tests: deterministic, no network. Each word is hashed
    into one of DIMS slots after a small synonym map has brought words of one meaning to one form, so
-   « m'enregistrer » lands where « inscription » does -- what a real model learns, written by hand.
+   "m'enregistrer" lands where "inscription" does -- what a real model learns, written by hand.
    `texts` keeps every text it was given (what was embedded, and how often). */
 import { createHash } from 'node:crypto';
 
